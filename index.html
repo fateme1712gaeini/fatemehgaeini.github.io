@@ -109,7 +109,8 @@
             min-height: 100vh;
             display: flex;
             align-items: center;
-            background: linear-gradient(135deg, var(--surface) 0%, var(--surface-variant) 50%, var(--surface) 100%);
+            background: linear-gradient(135deg, rgba(255,255,255,0.95) 0%, rgba(248,249,250,0.95) 50%, rgba(255,255,255,0.95) 100%), 
+                        url('images/web_poster.png') center/cover no-repeat;
             padding-top: 80px;
             position: relative;
             overflow: hidden;
@@ -123,7 +124,7 @@
             right: 0;
             bottom: 0;
             background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%234285f4' fill-opacity='0.03'%3E%3Ccircle cx='30' cy='30' r='4'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E") repeat;
-            opacity: 0.5;
+            opacity: 0.3;
         }
 
         .hero-container {
@@ -192,17 +193,17 @@
             width: 120px;
             height: 120px;
             border-radius: 50%;
-            background: linear-gradient(135deg, var(--google-blue), var(--meta-blue));
             margin: 0 auto 24px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
+            overflow: hidden;
             box-shadow: 0 4px 16px var(--shadow-light);
+            border: 3px solid var(--surface);
         }
 
-        .profile-image .material-icons {
-            font-size: 48px;
-            color: var(--surface);
+        .profile-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center;
         }
 
         .contact-chips {
@@ -771,7 +772,7 @@
             <div class="hero-profile fade-in delay-2">
                 <div class="profile-card">
                     <div class="profile-image">
-                        <span class="material-icons">person</span>
+                        <img src="images/profile.jpg" alt="Fatemeh Gaeini" />
                     </div>
                     <h3>Fatemeh Gaeini</h3>
                     <p>Environmental Engineering Graduate</p>
