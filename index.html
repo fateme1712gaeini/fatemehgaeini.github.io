@@ -354,6 +354,78 @@
             margin: 0 auto;
         }
 
+        /* About Section - Special Layout */
+        .about-section {
+            min-height: 100vh;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .about-container {
+            position: relative;
+            width: 100%;
+            height: 100vh;
+            display: flex;
+            align-items: center;
+        }
+
+        .about-background {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 1;
+        }
+
+        .about-background img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: left center;
+        }
+
+        .about-gradient {
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 60%;
+            height: 100%;
+            background: linear-gradient(to right, rgba(0,0,0,0) 0%, rgba(0,0,0,0.3) 30%, rgba(0,0,0,0.8) 70%, rgba(0,0,0,0.95) 100%);
+            z-index: 2;
+        }
+
+        .about-content {
+            position: relative;
+            z-index: 3;
+            margin-left: auto;
+            width: 50%;
+            padding: 60px 60px 60px 40px;
+            color: white;
+        }
+
+        .about-content .section-title {
+            color: white;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+
+        .about-content .section-subtitle {
+            color: rgba(255,255,255,0.9);
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.5);
+        }
+
+        .about-text p {
+            font-size: 16px;
+            line-height: 1.8;
+            color: rgba(255,255,255,0.95);
+            margin-bottom: 20px;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.3);
+        }
+
+        .about-text p:last-child {
+            margin-bottom: 0;
+        }
+
         /* Cards - Material Design */
         .card-grid {
             display: grid;
@@ -736,6 +808,28 @@
             .timeline-item {
                 margin-left: 12px;
             }
+
+            .about-container {
+                height: auto;
+                min-height: 100vh;
+                flex-direction: column;
+            }
+
+            .about-background img {
+                object-position: center center;
+            }
+
+            .about-gradient {
+                width: 100%;
+                background: linear-gradient(to bottom, rgba(0,0,0,0) 0%, rgba(0,0,0,0.3) 30%, rgba(0,0,0,0.8) 70%, rgba(0,0,0,0.95) 100%);
+            }
+
+            .about-content {
+                width: 100%;
+                margin-left: 0;
+                padding: 40px 24px;
+                text-align: center;
+            }
         }
 
         /* Animations */
@@ -853,34 +947,32 @@
     </section>
 
     <!-- About Section -->
-    <section id="about" class="section">
-        <div class="container">
-            <div class="section-header fade-in">
-                <h2 class="section-title">About Me</h2>
-                <p class="section-subtitle">
-                    Passionate about sustainable infrastructure and innovative project management solutions
-                </p>
+    <section id="about" class="about-section">
+        <div class="about-container">
+            <div class="about-background">
+                <img src="images/about_me.jpg" alt="About Fatemeh Gaeini" />
+                <div class="about-gradient"></div>
             </div>
-
-            <div class="card-grid cols-2 fade-in delay-1">
-                <div class="card">
-                    <div class="about-image">
-                        <img src="images/about_me.jpg" alt="About Fatemeh Gaeini" style="width: 100%; height: auto; border-radius: 12px; box-shadow: 0 4px 12px rgba(0,0,0,0.15);" />
-                    </div>
+            <div class="about-content">
+                <div class="section-header">
+                    <h2 class="section-title">About Me</h2>
+                    <p class="section-subtitle">
+                        Passionate about sustainable infrastructure and innovative project management solutions
+                    </p>
                 </div>
-                <div class="card">
-                    <p style="font-size: 16px; line-height: 1.8; color: var(--on-surface-variant);">
+                <div class="about-text">
+                    <p>
                         I am a dedicated Environmental Engineering graduate with a passion for sustainable infrastructure development 
                         and innovative project management. With over 5 years of hands-on experience in engineering projects, 
                         I bring a unique combination of technical expertise and leadership skills.
                     </p>
-                    <p style="font-size: 16px; line-height: 1.8; color: var(--on-surface-variant); margin-top: 16px;">
+                    <p>
                         Currently pursuing Project Management certification at the University of Toronto, I am committed to 
                         advancing my knowledge in Civil Engineering through graduate studies. My goal is to contribute to 
                         sustainable infrastructure solutions that address today's environmental challenges while ensuring 
                         structural integrity and safety.
                     </p>
-                    <p style="font-size: 16px; line-height: 1.8; color: var(--on-surface-variant); margin-top: 16px;">
+                    <p>
                         My experience spans structural design, transportation systems analysis, and cross-functional team leadership. 
                         I am particularly interested in the intersection of environmental considerations and civil engineering practices, 
                         aiming to develop innovative solutions for tomorrow's infrastructure needs.
