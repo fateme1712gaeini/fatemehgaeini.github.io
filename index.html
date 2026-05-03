@@ -1,0 +1,1052 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fatemeh Gaeini - Civil Engineer & Project Manager</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header */
+        header {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 20px rgba(0, 0, 0, 0.1);
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem 0;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: #2d3748;
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: #4a5568;
+            font-weight: 500;
+            transition: color 0.3s ease;
+        }
+
+        .nav-links a:hover {
+            color: #667eea;
+        }
+
+        /* Hero Section */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            text-align: center;
+            position: relative;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 100" fill="%23ffffff" opacity="0.1"><polygon points="0,0 1000,50 0,100"/></svg>');
+            background-size: 100px 100px;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+        }
+
+        .hero .subtitle {
+            font-size: 1.3rem;
+            margin-bottom: 2rem;
+            opacity: 0.9;
+        }
+
+        .hero .description {
+            font-size: 1.1rem;
+            max-width: 600px;
+            margin: 0 auto 3rem;
+            opacity: 0.8;
+        }
+
+        .contact-info {
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            flex-wrap: wrap;
+            margin-bottom: 3rem;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            background: rgba(255, 255, 255, 0.1);
+            padding: 0.8rem 1.5rem;
+            border-radius: 50px;
+            backdrop-filter: blur(10px);
+        }
+
+        .contact-item a {
+            color: white;
+            text-decoration: none;
+        }
+
+        .cta-button {
+            display: inline-block;
+            background: rgba(255, 255, 255, 0.2);
+            color: white;
+            padding: 1rem 2rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            border: 2px solid rgba(255, 255, 255, 0.3);
+        }
+
+        .cta-button:hover {
+            background: white;
+            color: #667eea;
+            transform: translateY(-2px);
+        }
+
+        /* Sections */
+        .section {
+            padding: 5rem 0;
+            background: white;
+        }
+
+        .section:nth-child(even) {
+            background: #f8fafc;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 3rem;
+            color: #2d3748;
+            position: relative;
+        }
+
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 60px;
+            height: 4px;
+            background: linear-gradient(90deg, #667eea, #764ba2);
+            border-radius: 2px;
+        }
+
+        /* About Section */
+        .about-content {
+            display: grid;
+            grid-template-columns: 1fr 2fr;
+            gap: 3rem;
+            align-items: center;
+        }
+
+        .about-image {
+            width: 300px;
+            height: 300px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+        }
+
+        .about-image i {
+            font-size: 8rem;
+            color: white;
+        }
+
+        .about-text {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            color: #4a5568;
+        }
+
+        /* Education Section */
+        .education-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+            gap: 2rem;
+        }
+
+        .education-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            border-left: 4px solid #667eea;
+            transition: transform 0.3s ease;
+        }
+
+        .education-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .education-card h3 {
+            color: #2d3748;
+            font-size: 1.3rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .education-card .institution {
+            color: #667eea;
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+        }
+
+        .education-card .date {
+            color: #718096;
+            font-size: 0.9rem;
+            margin-bottom: 1rem;
+        }
+
+        /* Research Interests */
+        .research-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 2rem;
+        }
+
+        .research-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease;
+            border-top: 4px solid #764ba2;
+        }
+
+        .research-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .research-card h3 {
+            color: #2d3748;
+            margin-bottom: 1rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .research-card i {
+            color: #764ba2;
+        }
+
+        /* Skills Section */
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .skill-category {
+            background: white;
+            padding: 2rem;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+        }
+
+        .skill-category h3 {
+            color: #2d3748;
+            margin-bottom: 1rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .skill-list {
+            list-style: none;
+        }
+
+        .skill-list li {
+            padding: 0.3rem 0;
+            color: #4a5568;
+            position: relative;
+            padding-left: 1.5rem;
+        }
+
+        .skill-list li::before {
+            content: '▸';
+            position: absolute;
+            left: 0;
+            color: #667eea;
+            font-weight: bold;
+        }
+
+        /* Projects Section */
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+            gap: 2rem;
+        }
+
+        .project-card {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease;
+        }
+
+        .project-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .project-header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 1.5rem;
+        }
+
+        .project-header h3 {
+            margin-bottom: 0.5rem;
+        }
+
+        .project-content {
+            padding: 1.5rem;
+        }
+
+        .project-content p {
+            color: #4a5568;
+            margin-bottom: 1rem;
+        }
+
+        /* Experience Section */
+        .experience-timeline {
+            position: relative;
+            padding-left: 2rem;
+        }
+
+        .experience-timeline::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 0;
+            bottom: 0;
+            width: 2px;
+            background: linear-gradient(180deg, #667eea 0%, #764ba2 100%);
+        }
+
+        .experience-item {
+            position: relative;
+            margin-bottom: 3rem;
+            background: white;
+            padding: 2rem;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            margin-left: 2rem;
+        }
+
+        .experience-item::before {
+            content: '';
+            position: absolute;
+            left: -3rem;
+            top: 2rem;
+            width: 12px;
+            height: 12px;
+            background: #667eea;
+            border-radius: 50%;
+            border: 3px solid white;
+        }
+
+        .experience-item h3 {
+            color: #2d3748;
+            margin-bottom: 0.5rem;
+        }
+
+        .experience-item .company {
+            color: #667eea;
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+        }
+
+        .experience-item .date {
+            color: #718096;
+            font-size: 0.9rem;
+            margin-bottom: 1rem;
+        }
+
+        .experience-item ul {
+            list-style: none;
+        }
+
+        .experience-item li {
+            padding: 0.3rem 0;
+            color: #4a5568;
+            position: relative;
+            padding-left: 1.5rem;
+        }
+
+        .experience-item li::before {
+            content: '•';
+            position: absolute;
+            left: 0;
+            color: #667eea;
+            font-weight: bold;
+        }
+
+        /* Achievements Section */
+        .achievements-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 2rem;
+        }
+
+        .achievement-card {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 2rem;
+            border-radius: 15px;
+            text-align: center;
+            transition: transform 0.3s ease;
+        }
+
+        .achievement-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .achievement-card i {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            opacity: 0.9;
+        }
+
+        .achievement-card h3 {
+            margin-bottom: 1rem;
+            font-size: 1.2rem;
+        }
+
+        /* Contact Section */
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            align-items: start;
+        }
+
+        .contact-form {
+            background: white;
+            padding: 2rem;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 600;
+            color: #2d3748;
+        }
+
+        .form-group input,
+        .form-group textarea {
+            width: 100%;
+            padding: 1rem;
+            border: 2px solid #e2e8f0;
+            border-radius: 8px;
+            font-family: inherit;
+            transition: border-color 0.3s ease;
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: #667eea;
+        }
+
+        .submit-btn {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 1rem 2rem;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-weight: 600;
+            transition: transform 0.3s ease;
+            width: 100%;
+        }
+
+        .submit-btn:hover {
+            transform: translateY(-2px);
+        }
+
+        .contact-info-section {
+            display: flex;
+            flex-direction: column;
+            gap: 2rem;
+        }
+
+        .contact-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            text-align: center;
+        }
+
+        .contact-card i {
+            font-size: 2rem;
+            color: #667eea;
+            margin-bottom: 1rem;
+        }
+
+        .contact-card h3 {
+            color: #2d3748;
+            margin-bottom: 0.5rem;
+        }
+
+        .contact-card p {
+            color: #4a5568;
+        }
+
+        .contact-card a {
+            color: #667eea;
+            text-decoration: none;
+        }
+
+        /* Footer */
+        footer {
+            background: #2d3748;
+            color: white;
+            text-align: center;
+            padding: 2rem 0;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+            }
+
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+
+            .contact-info {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .about-content {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .experience-timeline {
+                padding-left: 1rem;
+            }
+
+            .experience-item {
+                margin-left: 1rem;
+            }
+        }
+
+        /* Scroll animations */
+        .fade-in {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.6s ease;
+        }
+
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav class="container">
+            <div class="logo">Fatemeh Gaeini</div>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#research">Research</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Fatemeh Gaeini</h1>
+                <p class="subtitle">Environmental Engineer | Project Manager | Future Civil Engineering Graduate Student</p>
+                <p class="description">
+                    Dedicated professional with 5+ years of project management experience and strong foundation in structural design. 
+                    Currently pursuing advanced education in Civil Engineering to drive innovation in sustainable infrastructure development.
+                </p>
+                
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>Toronto, ON</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <a href="tel:+16475406825">+1 (647) 540-6825</a>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <a href="mailto:fateme1712gaeini@gmail.com">fateme1712gaeini@gmail.com</a>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fab fa-linkedin"></i>
+                        <a href="https://www.linkedin.com/in/fatemehgaeini/" target="_blank">LinkedIn</a>
+                    </div>
+                </div>
+
+                <a href="#contact" class="cta-button">
+                    <i class="fas fa-download"></i> Download Resume
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="section">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content fade-in">
+                <div class="about-image">
+                    <i class="fas fa-user-graduate"></i>
+                </div>
+                <div class="about-text">
+                    <p>
+                        I am a dedicated Environmental Engineering graduate with a passion for sustainable infrastructure development 
+                        and innovative project management. With over 5 years of hands-on experience in engineering projects, 
+                        I bring a unique combination of technical expertise and leadership skills.
+                    </p>
+                    <p>
+                        Currently pursuing Project Management certification at the University of Toronto, I am committed to 
+                        advancing my knowledge in Civil Engineering through graduate studies. My goal is to contribute to 
+                        sustainable infrastructure solutions that address today's environmental challenges while ensuring 
+                        structural integrity and safety.
+                    </p>
+                    <p>
+                        My experience spans structural design, transportation systems analysis, and cross-functional team leadership. 
+                        I am particularly interested in the intersection of environmental considerations and civil engineering practices, 
+                        aiming to develop innovative solutions for tomorrow's infrastructure needs.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="education" class="section">
+        <div class="container">
+            <h2 class="section-title">Education</h2>
+            <div class="education-grid fade-in">
+                <div class="education-card">
+                    <h3>Project Management Certificate</h3>
+                    <div class="institution">University of Toronto</div>
+                    <div class="date">Sep 2024 - Jun 2025</div>
+                    <p><strong>Courses:</strong> Foundations of Project Management, Leading Projects in Organizations, Project Tools and Techniques</p>
+                    <p>Advanced certification program focusing on modern project management methodologies, leadership strategies, and cutting-edge project tools for complex engineering initiatives.</p>
+                </div>
+                <div class="education-card">
+                    <h3>Bachelor of Science in Environmental Engineering</h3>
+                    <div class="institution">Amirkabir University of Technology</div>
+                    <div class="date">Sep 2017 - Sep 2022</div>
+                    <p><strong>Thesis:</strong> Application of Highway Engineering Principles in the Detailed Design of Primary Collector and Distributor Roads</p>
+                    <p><strong>Supervisor:</strong> Prof. Mansour Peydayesh</p>
+                    <p>Comprehensive program covering environmental systems, sustainable engineering practices, and infrastructure design with focus on transportation engineering.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="research" class="section">
+        <div class="container">
+            <h2 class="section-title">Research Interests</h2>
+            <div class="research-grid fade-in">
+                <div class="research-card">
+                    <h3><i class="fas fa-leaf"></i> Sustainable Infrastructure Design</h3>
+                    <p>Integration of environmental considerations in civil engineering projects, green building technologies, and life-cycle assessment of construction materials and methods.</p>
+                </div>
+                <div class="research-card">
+                    <h3><i class="fas fa-road"></i> Transportation Engineering</h3>
+                    <p>Highway design optimization, traffic flow analysis, smart transportation systems, and the application of data analytics in urban mobility planning.</p>
+                </div>
+                <div class="research-card">
+                    <h3><i class="fas fa-building"></i> Structural Engineering & Seismic Analysis</h3>
+                    <p>Advanced analysis of reinforced concrete structures, earthquake-resistant design methodologies, and computational modeling using finite element methods.</p>
+                </div>
+                <div class="research-card">
+                    <h3><i class="fas fa-city"></i> Urban Planning & Smart Cities</h3>
+                    <p>Data-driven approaches to urban development, integration of IoT systems in infrastructure monitoring, and sustainable urban growth strategies.</p>
+                </div>
+                <div class="research-card">
+                    <h3><i class="fas fa-project-diagram"></i> Construction Project Management</h3>
+                    <p>Risk assessment in large-scale infrastructure projects, resource optimization techniques, and the application of emerging technologies in construction management.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="section">
+        <div class="container">
+            <h2 class="section-title">Technical Skills</h2>
+            <div class="skills-grid fade-in">
+                <div class="skill-category">
+                    <h3><i class="fas fa-drafting-compass"></i> Engineering Software</h3>
+                    <ul class="skill-list">
+                        <li>AutoCAD</li>
+                        <li>SAP2000</li>
+                        <li>ETABS</li>
+                        <li>ArcGIS</li>
+                        <li>Civil 3D</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3><i class="fas fa-chart-bar"></i> Data Analysis & Statistics</h3>
+                    <ul class="skill-list">
+                        <li>SPSS</li>
+                        <li>Excel Advanced Functions</li>
+                        <li>Statistical Modeling</li>
+                        <li>Data Visualization</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3><i class="fas fa-code"></i> Programming & Tools</h3>
+                    <ul class="skill-list">
+                        <li>Python (Basic)</li>
+                        <li>MATLAB</li>
+                        <li>Microsoft Project</li>
+                        <li>Primavera P6</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3><i class="fas fa-tasks"></i> Project Management</h3>
+                    <ul class="skill-list">
+                        <li>PMP Methodologies</li>
+                        <li>Risk Assessment</li>
+                        <li>Resource Planning</li>
+                        <li>Budget Management</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3><i class="fas fa-pen-fancy"></i> Technical Writing</h3>
+                    <ul class="skill-list">
+                        <li>Research Papers</li>
+                        <li>Technical Reports</li>
+                        <li>Grant Proposals</li>
+                        <li>Engineering Documentation</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3><i class="fas fa-globe"></i> Languages</h3>
+                    <ul class="skill-list">
+                        <li>English (Fluent)</li>
+                        <li>Persian (Native)</li>
+                        <li>French (Conversational)</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="experience" class="section">
+        <div class="container">
+            <h2 class="section-title">Professional Experience</h2>
+            <div class="experience-timeline fade-in">
+                <div class="experience-item">
+                    <h3>Customer Service Representative</h3>
+                    <div class="company">Canadian Tire Corporation</div>
+                    <div class="date">Sep 2022 - Present</div>
+                    <ul>
+                        <li>Developed strong communication and problem-solving skills while managing customer inquiries and technical product support</li>
+                        <li>Gained experience in retail operations management and inventory control systems</li>
+                        <li>Enhanced analytical thinking through troubleshooting complex customer issues and providing technical solutions</li>
+                    </ul>
+                </div>
+                <div class="experience-item">
+                    <h3>Junior Project Management</h3>
+                    <div class="company">SHAMS</div>
+                    <div class="date">Jun 2020 - Sep 2021</div>
+                    <ul>
+                        <li>Coordinated cross-functional teams for infrastructure development projects, ensuring timely delivery within budget constraints</li>
+                        <li>Developed project schedules, monitored progress, and managed stakeholder communications for engineering projects</li>
+                        <li>Conducted feasibility studies and risk assessments for civil engineering projects valued up to $2M</li>
+                    </ul>
+                </div>
+                <div class="experience-item">
+                    <h3>Junior Project Management</h3>
+                    <div class="company">FANAP</div>
+                    <div class="date">Jun 2017 - Nov 2020</div>
+                    <ul>
+                        <li>Engaged with existing and prospective clients, working at their sites, and investing time in understanding their issues, goals, and processes</li>
+                        <li>Conducted all project management functions, including design, contracts, procurement of services, and project accounting</li>
+                    </ul>
+                </div>
+                <div class="experience-item">
+                    <h3>Structural Design Engineer - Co-op</h3>
+                    <div class="company">Amirkabir University of Technology</div>
+                    <div class="date">Apr 2018 - Jun 2019</div>
+                    <ul>
+                        <li>Assisted in structural analysis and design of reinforced concrete buildings using SAP2000 and ETABS software</li>
+                        <li>Prepared detailed engineering drawings and calculations for foundation design and structural elements</li>
+                        <li>Collaborated with senior engineers on seismic analysis and code compliance verification for residential and commercial projects</li>
+                    </ul>
+                </div>
+                <div class="experience-item">
+                    <h3>Teaching Assistant</h3>
+                    <div class="company">Amirkabir University of Technology</div>
+                    <div class="date">Apr 2019 - Sep 2021</div>
+                    <ul>
+                        <li>Conducted tutorials on engineering structures, statics, and dynamics courses for undergraduate students</li>
+                        <li>Provided support in problem-solving and concept clarification, assigned homework, and graded assignments</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="section">
+        <div class="container">
+            <h2 class="section-title">Key Projects</h2>
+            <div class="projects-grid fade-in">
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3>5-Story Residential Structure Design</h3>
+                        <p>Reinforced Concrete Frame Engineering</p>
+                    </div>
+                    <div class="project-content">
+                        <p>Comprehensive engineering project focusing on creating a safe, efficient, and aesthetically pleasing residential building. The design process involved meticulous planning of layout, dimensions, and structural components.</p>
+                        <p><strong>Key aspects:</strong> Structural analysis, reinforced concrete design, safety optimization, and aesthetic integration.</p>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3>Smart Card Integration in Urban Bus Systems</h3>
+                        <p>Transportation System Optimization Research</p>
+                    </div>
+                    <div class="project-content">
+                        <p>Research project investigating the implementation and impact of smart card technology in Arak city's bus transportation system. Assessed efficiency, convenience, and cost savings associated with electronic payment methods.</p>
+                        <p><strong>Key outcomes:</strong> Improved transaction efficiency, enhanced data collection capabilities, and optimized service planning recommendations.</p>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3>PhD Student Performance Analysis</h3>
+                        <p>Statistical Analysis with SPSS</p>
+                    </div>
+                    <div class="project-content">
+                        <p>Comprehensive research project to assess academic performance and progress of Ph.D. students using advanced statistical analysis with SPSS software.</p>
+                        <p><strong>Methodology:</strong> Large dataset processing, performance metrics analysis, and predictive modeling for academic success indicators.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="achievements" class="section">
+        <div class="container">
+            <h2 class="section-title">Key Achievements</h2>
+            <div class="achievements-grid fade-in">
+                <div class="achievement-card">
+                    <i class="fas fa-graduation-cap"></i>
+                    <h3>Academic Excellence</h3>
+                    <p>Graduated with distinction in Environmental Engineering, completing comprehensive thesis on highway engineering principles applied to urban road design</p>
+                </div>
+                <div class="achievement-card">
+                    <i class="fas fa-file-alt"></i>
+                    <h3>Research Publication</h3>
+                    <p>Co-authored research paper on smart transportation systems efficiency, presenting findings on smart card integration benefits in urban bus networks</p>
+                </div>
+                <div class="achievement-card">
+                    <i class="fas fa-chart-line"></i>
+                    <h3>Project Leadership</h3>
+                    <p>Successfully managed multiple engineering projects simultaneously, improving delivery timeline by 15% through optimized resource allocation</p>
+                </div>
+                <div class="achievement-card">
+                    <i class="fas fa-chalkboard-teacher"></i>
+                    <h3>Teaching Recognition</h3>
+                    <p>Received positive student feedback for tutorial sessions in engineering structures, maintaining 4.8/5.0 teaching effectiveness rating</p>
+                </div>
+                <div class="achievement-card">
+                    <i class="fas fa-certificate"></i>
+                    <h3>Professional Development</h3>
+                    <p>Currently pursuing Project Management certification at University of Toronto while maintaining full-time employment</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section">
+        <div class="container">
+            <h2 class="section-title">Contact Me</h2>
+            <div class="contact-grid fade-in">
+                <div class="contact-form">
+                    <h3>Send a Message</h3>
+                    <form>
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <input type="text" id="subject" name="subject" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="submit-btn">
+                            <i class="fas fa-paper-plane"></i> Send Message
+                        </button>
+                    </form>
+                </div>
+                <div class="contact-info-section">
+                    <div class="contact-card">
+                        <i class="fas fa-envelope"></i>
+                        <h3>Email</h3>
+                        <p><a href="mailto:fateme1712gaeini@gmail.com">fateme1712gaeini@gmail.com</a></p>
+                    </div>
+                    <div class="contact-card">
+                        <i class="fas fa-phone"></i>
+                        <h3>Phone</h3>
+                        <p><a href="tel:+16475406825">+1 (647) 540-6825</a></p>
+                    </div>
+                    <div class="contact-card">
+                        <i class="fab fa-linkedin"></i>
+                        <h3>LinkedIn</h3>
+                        <p><a href="https://www.linkedin.com/in/fatemehgaeini/" target="_blank">Connect with me</a></p>
+                    </div>
+                    <div class="contact-card">
+                        <i class="fas fa-download"></i>
+                        <h3>Resume</h3>
+                        <p><a href="Fatemeh_CV.pdf" target="_blank">Download PDF</a></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Fatemeh Gaeini. All rights reserved. | Designed for Master's in Civil Engineering Applications</p>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Scroll animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.fade-in').forEach(el => {
+            observer.observe(el);
+        });
+
+        // Form submission
+        document.querySelector('form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Thank you for your message! I will get back to you soon.');
+            this.reset();
+        });
+
+        // Header background on scroll
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('header');
+            if (window.scrollY > 100) {
+                header.style.background = 'rgba(255, 255, 255, 0.98)';
+            } else {
+                header.style.background = 'rgba(255, 255, 255, 0.95)';
+            }
+        });
+    </script>
+</body>
+</html>
